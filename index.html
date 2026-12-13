@@ -2,143 +2,257 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shuvam | Video Editor for Brands</title>
 <meta name="description" content="Video editor for international brands. Short-form, promo and talking-head edits that hold attention and drive action.">
-<meta property="og:title" content="YOUR NAME | Video Editor for Brands">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://yourdomain.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shuvam">
+<meta property="og:title" content="Shuvam | Video Editor for Brands">
 <meta property="og:description" content="Short-form, promo and talking-head edits that hold attention and drive action.">
-<meta property="og:image" content="assets/og.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='%23ff3b2f'/></svg>">
+<meta property="og:image" content="https://yourdomain.com/assets/og.jpg">
+<meta property="og:url" content="https://yourdomain.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shuvam | Video Editor for Brands">
+<meta name="twitter:description" content="Short-form, promo and talking-head edits that hold attention and drive action.">
+<meta name="twitter:image" content="https://yourdomain.com/assets/og.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ccircle%20cx='50'%20cy='50'%20r='34'%20fill='%23ff3b2f'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script defer src="script.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shuvam",
+  "jobTitle": "Video Editor",
+  "url": "https://yourdomain.com",
+  "email": "showmiksaha04@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Rajshahi", "addressCountry": "BD" },
+  "sameAs": [
+    "https://youtube.com/@YOUR_HANDLE",
+    "https://instagram.com/YOUR_HANDLE",
+    "https://linkedin.com/in/YOUR_HANDLE"
+  ]
+}
+</script>
 </head>
 <body>
 
-<nav class="nav">
+<a class="skip" href="#work">Skip to work</a>
+
+<nav class="nav" aria-label="Main">
   <a href="#home" class="logo">Shuvam</a>
-  <div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a></div>
+  <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="links" id="nav-links">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#about">About</a>
+  </div>
   <a href="#contact" class="cta">Start a project</a>
 </nav>
 
 <header class="hero" id="home">
   <h1>Videos that hold attention and move your audience to act</h1>
   <p>I edit short-form, promo and talking-head videos for brands that want results, not just good-looking cuts.</p>
-  <!-- showreel-loop.mp4 with a muted 10 to 15 second loop (under 8 MB) -->
+
+  <!-- Replace with your real 10–15s loop under 8 MB. Poster recommended. -->
   <div class="reel">
-    <video src="assets/showreel-loop.mp4" autoplay muted loop playsinline></video>
-    <span class="rec"><i></i>REC</span><span class="tc" id="tc">00:00:00:00</span>
+    <video src="assets/showreel-loop.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+    <span class="rec" aria-hidden="true"><i></i>REC</span>
+    <span class="tc" id="tc" aria-hidden="true">00:00:00:00</span>
   </div>
+
   <div class="row">
-    <button class="btn" data-embed="https://www.youtube.com/embed/YOUR_SHOWREEL_ID">Watch showreel</button>
+    <button class="btn" type="button" data-embed="https://www.youtube.com/embed/YOUR_SHOWREEL_ID">Watch showreel</button>
     <a href="#contact" class="btn ghost">Book a call</a>
   </div>
 </header>
 
-<!-- Hero Section 2 -->
-<div class="stats">
-  <div><b>5M</b><span>views generated</span></div>
-  <div><b>272+</b><span>projects delivered</span></div>
-  <div><b>5 years</b><span>editing for brands</span></div>
-  <div><b>48 hours</b><span>to first cut</span></div>
-</div>
-
-<section id="work">
-  <h2>Selected work</h2>
-  <div class="filters">
-    <button class="f on" data-f="all">All</button>
-    <button class="f" data-f="short">Short-form</button>
-    <button class="f" data-f="promo">Promo</button>
-    <button class="f" data-f="talking">Talking head</button>
-    <button class="f" data-f="ads">Ads</button>
+<main>
+  <div class="stats">
+    <div><b>5M</b><span>views generated</span></div>
+    <div><b>272+</b><span>projects delivered</span></div>
+    <div><b>5 years</b><span>editing for brands</span></div>
+    <div><b>48 hours</b><span>to first cut</span></div>
   </div>
-  <div id="workList"></div>
-</section>
 
-<section class="light" id="services">
-  <h2>What I do</h2>
-  <div class="sv"><h3>Short-form content</h3><p>Reels, Shorts and TikToks built around a hook in the first two seconds, with pacing, captions and sound that keep people watching.</p></div>
-  <div class="sv"><h3>Promo and brand films</h3><p>Story-led edits with motion graphics and color, from product launches to founder films.</p></div>
-  <div class="sv"><h3>Talking-head and YouTube</h3><p>Clean, retention-focused edits for founders, educators and creators, with b-roll, graphics and chapters.</p></div>
-</section>
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="f on" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="f" type="button" data-f="short" aria-pressed="false">Short-form</button>
+      <button class="f" type="button" data-f="promo" aria-pressed="false">Promo</button>
+      <button class="f" type="button" data-f="saas" aria-pressed="false">SaaS</button>
+      <button class="f" type="button" data-f="talking-head" aria-pressed="false">Talking-head</button>
+    </div>
+    <noscript>
+      <p style="padding:16px 0;color:var(--mut)">Enable JavaScript to view the interactive portfolio, or <a href="mailto:showmiksaha04@gmail.com" style="color:var(--rec)">email me</a> for the full case studies.</p>
+    </noscript>
+    <div id="workList" aria-live="polite"></div>
+  </section>
 
-<section id="process">
-  <h2>How we work</h2>
-  <div class="steps">
-    <div class="step"><b>1</b><h3>Brief</h3><p>You share the goal, audience and references. I reply with questions and a timeline.</p></div>
-    <div class="step"><b>2</b><h3>First cut</h3><p>You get a full first edit, usually within 48 hours for short-form.</p></div>
-    <div class="step"><b>3</b><h3>Revisions</h3><p>Clear, consolidated feedback rounds until it's exactly right.</p></div>
-    <div class="step"><b>4</b><h3>Delivery</h3><p>Final files in every format you need, organized and ready to post.</p></div>
-  </div>
-</section>
+  <section class="light" id="services">
+    <h2>What I do</h2>
+    <div class="sv"><h3>Short-form content</h3><p>Reels, Shorts and TikToks built around a hook in the first two seconds, with pacing, captions and sound that keep people watching.</p></div>
+    <div class="sv"><h3>Promo and brand films</h3><p>Story-led edits with motion graphics and color, from product launches to founder films.</p></div>
+    <div class="sv"><h3>Talking-head and YouTube</h3><p>Clean, retention-focused edits for founders, educators and creators, with b-roll, graphics and chapters.</p></div>
+  </section>
 
-<section class="light" id="about">
-  <div class="about">
-    <div class="photo" style="background-image:url(Shuvam/me.jpg)"></div>
+  <section id="process">
+    <h2>How we work</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Brief</h3><p>You share the goal, audience and references. I reply with questions and a timeline.</p></div>
+      <div class="step"><b>2</b><h3>First cut</h3><p>You get a full first edit, usually within 48 hours for short-form.</p></div>
+      <div class="step"><b>3</b><h3>Revisions</h3><p>Clear, consolidated feedback rounds until it's exactly right.</p></div>
+      <div class="step"><b>4</b><h3>Delivery</h3><p>Final files in every format you need, organized and ready to post.</p></div>
+    </div>
+  </section>
+
+  <section class="light" id="about">
+    <div class="about">
+      <img class="photo" src="img/me.jpg" alt="Shuvam, video editor" loading="lazy" width="640" height="800">
+      <div>
+        <h2>About me</h2>
+        <p><strong>I'm Shuvam</strong>, a video editor from Rajshahi, Bangladesh. I work with brands across Europe, the US and Asia, and I care about one thing: edits that earn attention and do their job.
+          <br>
+          <strong>I'm not interested in fancy edits or unnecessary effects. What matters is the actual value your content delivers. If it serves its purpose, engages the audience and achieves the desired results, that's what counts.</strong></p>
+        <div class="tools"><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof">
+    <h2>Client words</h2>
+    <div class="marq"><div class="tg">
+      <div class="t">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+        <p>"The editing was exactly what we needed. Great editing and a strong understanding of how to keep viewers engaged. Communication was smooth."</p>
+        <div class="who"><img class="av" src="img/james-carter.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>James Carter</b><span>Founder, Carter Media Group</span></div></div>
+      </div>
+      <div class="t">
+        <div class="stars" role="img" aria-label="4 out of 5 stars">⭐⭐⭐⭐☆</div>
+        <p>"Delivery was a bit late, but the output was great. Definitely would work with him again."</p>
+        <div class="who"><img class="av" src="img/kenji-tanaka.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>Kenji Tanaka</b><span>CEO, Kenji Digital</span></div></div>
+      </div>
+      <div class="t">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+        <p>"He understood the vision from the beginning and delivered an edit that matched exactly what I had in mind. Honest, reliable and easy to work with."</p>
+        <div class="who"><img class="av" src="img/oliver-bennett.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>Oliver Bennett</b><span>Content Creator</span></div></div>
+      </div>
+      <div class="t">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+        <p>"We weren't looking for unnecessary effects. We wanted content that increases our sales and communicates clearly. That's exactly what he delivered."</p>
+        <div class="who"><img class="av" src="img/arjun-mehta.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>Arjun Mehta</b><span>Marketing Director · Nova Agency</span></div></div>
+      </div>
+      <div class="t">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+        <p>"The videos weren't just visually appealing; they helped us communicate our message more effectively and generate stronger audience engagement. A great investment for our brand."</p>
+        <div class="who"><img class="av" src="img/alexander-reed.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>Alexander Reed</b><span>Founder &amp; CEO · GrowthLab Media</span></div></div>
+      </div>
+      <div class="t">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+        <p>"His videos create a noticeable difference in how our audience interacts with our content. We finally have videos that support our marketing goals."</p>
+        <div class="who"><img class="av" src="img/nathan-williams.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>Nathan Williams</b><span>ScaleUp Digital</span></div></div>
+      </div>
+      <div class="t">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+        <p>"What impressed me most was the attention to detail — the final result felt polished and professional."</p>
+        <div class="who"><img class="av" src="img/haruto-sato.jpeg" alt="" loading="lazy" width="52" height="52" data-avatar><div><b>Haruto Sato</b><span>Startup Business</span></div></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="light" id="faq">
+    <h2>Questions</h2>
+    <details><summary>How fast is turnaround?</summary><p>Short-form first cut: 48 hours. Longer videos: 3–5 days.</p></details>
+    <details><summary>How many revisions are included?</summary><p>Two rounds of revisions are included. Extra rounds are quoted separately.</p></details>
+    <details><summary>How does payment work?</summary><p>50% upfront, 50% on delivery — bank transfer or Wise.</p></details>
+    <details><summary>Can you work in my timezone?</summary><p>I'm in UTC+6 and overlap with European mornings. I reply within 24 hours.</p></details>
+    <details><summary>What do you need from me?</summary><p>Raw footage, a short brief and any references or brand assets.</p></details>
+  </section>
+
+  <section class="contact" id="contact">
     <div>
-      <h2>About me</h2>
-      <p><strong>I'm Shuvam</strong>, a video editor from Rajshahi, Bangladesh. I work with brands in Europe, Us, Germany, Asia and care about one thing: edits that earn attention and do their job. 
-        <br>
-        <strong>I'm not interested in fancy edits or unnecessary effects. What matters to me is the actual value your content delivers. If it serves its purpose, engages the audience, and achieves the desired results, that's what counts.</strong></p>
-      <div class="tools"><span>Premiere Pro</span><span>After Effects</span><span>Davinci Resolve</span></div>
+      <h2>Let's make something worth watching</h2>
+      <a href="https://calendly.com/YOUR_LINK" class="btn" target="_blank" rel="noopener noreferrer">Book a call</a>
+      <a href="mailto:showmiksaha04@gmail.com" class="mail">showmiksaha04@gmail.com</a>
     </div>
-  </div>
-</section>
 
-<section id="proof">
-  <h2>Client words</h2>
-  <div class="marq"><div class="tg">
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div><p>"The editing was exactly what we needed. Great editing and a strong understanding of how to keep viewers engaged. Communication was smooth."</p><div class="who"><img class="av" src="img/james-carter.jpeg" alt="James Carter" onerror="this.style.opacity=0"><div><b>James Carter</b><span>Founder, Carter Media Group</span></div></div></div>
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐☆</div><p>"Delivery is a bit late. But the output was great. Definately work with him again"</p><div class="who"><img class="av" src="img/kenji-tanaka.jpeg" alt="Kenji Tanaka" onerror="this.style.opacity=0"><div><b>Kenji Tanaka</b><span>CEO, Kenji Digital</span></div></div></div>
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div><p>"He understood the vision from the beginning and delivered an edit that matched exactly what I had in mind. Honest, reliable and easy to work with."</p><div class="who"><img class="av" src="img/oliver-bennett.jpeg" alt="Oliver Bennett" onerror="this.style.opacity=0"><div><b>Oliver Bennett</b><span>Content Creator</span></div></div></div>
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div><p>"We weren't looking for unnecessary effects. We wanted content that increase our sells, communicated clearly. That's exactly what he delivered."</p><div class="who"><img class="av" src="img/arjun-mehta.jpeg" alt="Arjun Mehta" onerror="this.style.opacity=0"><div><b>Arjun Mehta</b><span>Marketing Director · Nova Agency</span></div></div></div>
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div><p>"The videos weren't just visually appealing; they actually helped us communicate our message more effectively and generate stronger audience engagement. A great investment for our brand."</p><div class="who"><img class="av" src="img/alexander-reed.jpeg" alt="Alexander Reed" onerror="this.style.opacity=0"><div><b>Alexander Reed</b><span>Founder & CEO · GrowthLab Media</span></div></div></div>
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div><p>"His videos create noticeable difference in how our audience interacted with our content. We finally had videos that supported our marketing goals."</p><div class="who"><img class="av" src="img/nathan-williams.jpeg" alt="Nathan Williams" onerror="this.style.opacity=0"><div><b>Nathan Williams</b><span>ScaleUp Digital</span></div></div></div>
-    <div class="t"><div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div><p>"What impressed me most was the attention to detail and the final result felt polished and professional."</p><div class="who"><img class="av" src="img/haruto-sato.jpeg" alt="Haruto Sato" onerror="this.style.opacity=0"><div><b>Haruto Sato</b><span>Startup Business</span></div></div></div>
-
-  </div></div>
-</section>
-
-<section class="light" id="faq">
-  <h2>Questions</h2>
-  <details><summary>How fast is turnaround?</summary><p>[Short-form: 48 hours for a first cut. Longer videos: X to X days.]</p></details>
-  <details><summary>How many revisions are included?</summary><p>[Two rounds of revisions are included. Extra rounds are quoted separately.]</p></details>
-  <details><summary>How does payment work?</summary><p>[For example: 50% upfront, 50% on delivery, by bank transfer or Wise.]</p></details>
-  <details><summary>Can you work in my timezone?</summary><p>[I'm in UTC+6 and overlap with European mornings. I reply within 24 hours.]</p></details>
-  <details><summary>What do you need from me?</summary><p>Raw footage, a short brief, and any references or brand assets.</p></details>
-</section>
-
-<section class="contact" id="contact">
-  <div>
-    <h2>Let's make something worth watching</h2>
-    <a href="https://calendly.com/YOUR_LINK" class="btn">Book a call</a>
-    <a href="mailto:showmiksaha04@gmail.com" class="mail">showmiksaha04@gmail.com</a>
-  </div>
-  <!-- Create a free form at formspree.io and paste your form ID below -->
-  <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-    <div class="two"><input name="name" placeholder="Your name" required autocomplete="name"><input name="email" type="email" placeholder="Email" required autocomplete="email"></div>
-    <div class="two">
-      <select name="type" aria-label="Project type"><option>Short-form</option><option>Promo</option><option>Talking head</option><option>Something else</option></select>
-      <select name="budget" aria-label="Budget range"><option>Under $500</option><option>$500 to $1,500</option><option>$1,500 to $5,000</option><option>$5,000+</option></select>
-    </div>
-    <textarea name="message" rows="4" placeholder="Tell me about the project" required></textarea>
-    <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn" type="submit">Send message</button>
-    <p id="status" role="status"></p>
-  </form>
-</section>
+    <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <div class="two">
+        <div>
+          <label class="sr-only" for="f-name">Your name</label>
+          <input id="f-name" name="name" placeholder="Your name" required autocomplete="name">
+        </div>
+        <div>
+          <label class="sr-only" for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" placeholder="Email" required autocomplete="email">
+        </div>
+      </div>
+      <div class="two">
+        <div>
+          <label class="sr-only" for="f-type">Project type</label>
+          <select id="f-type" name="type" required>
+            <option value="" disabled selected>Project type</option>
+            <option>Short-form</option>
+            <option>Promo</option>
+            <option>Talking head</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div>
+          <label class="sr-only" for="f-budget">Budget range</label>
+          <select id="f-budget" name="budget" required>
+            <option value="" disabled selected>Budget range</option>
+            <option>Under $500</option>
+            <option>$500 to $1,500</option>
+            <option>$1,500 to $5,000</option>
+            <option>$5,000+</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label class="sr-only" for="f-message">Project details</label>
+        <textarea id="f-message" name="message" rows="4" placeholder="Tell me about the project" required></textarea>
+      </div>
+      <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send message</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
 
 <footer>
   <span>© 2026 Shuvam</span>
-  <span class="soc"><a href="#">YouTube</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="privacy.html">Privacy</a></span>
+  <span class="soc">
+    <a href="https://youtube.com/@YOUR_HANDLE" target="_blank" rel="noopener noreferrer">YouTube</a>
+    <a href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://linkedin.com/in/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="privacy.html">Privacy</a>
+  </span>
 </footer>
 
-<div class="modal" id="modal" hidden><button class="x" data-close aria-label="Close video">×</button><iframe id="frame" allow="autoplay; fullscreen" allowfullscreen title="Video player"></iframe></div>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="x" type="button" data-close aria-label="Close video">×</button>
+  <iframe id="frame" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Video player"></iframe>
+</div>
 
-<script src="script.js"></script>
 </body>
 </html>
